@@ -1,0 +1,5 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaaaaaapmwcb4e72srazad3v4oxdu6zzmmsou2grng3fulrkoctopvpibqa"
+user_ocid        = "ocid1.user.oc1..aaaaaaaa2zf5ael7rdvrldmvh7qa7k5ff35lt2hhr5g47ce5yjl22sbr76bq"
+fingerprint      = "de:4f:3c:21:e6:92:ff:f3:cd:c5:0a:11:97:7e:1d:4a"
+private_key_path = "C:/Users/admin/Downloads/nkharade01@gmail.com-2025-11-05T12_52_37.622Z.pem"
+region           = "ap-mumbai-1"
